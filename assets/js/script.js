@@ -33,8 +33,8 @@ function displayWeather(data) {
 
     let iconPath = "assets/images/default.png";
 
-    if (icon === "Clear") iconPath = "assets/images/sunny.png";
-    else if (icon === "Clouds") iconPath = "assets/images/cloudy.png";
+    if (icon === "Clear") iconPath = "assets/images/sunny.jpeg";
+    else if (icon === "Clouds") iconPath = "assets/images/cloudy.jpeg";
     else if (icon === "Rain") iconPath = "assets/images/rain.png";
     else if (icon === "Thunderstorm") iconPath = "assets/images/storm.png";
 
